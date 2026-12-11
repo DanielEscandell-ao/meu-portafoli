@@ -1,0 +1,1 @@
+Este proyecto es una practica de digitalizacion de DAW1, realizado por Daniel Escandell Garcia.
